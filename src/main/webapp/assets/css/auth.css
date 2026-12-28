@@ -1,0 +1,50 @@
+/* SkillBridge AI — Split Auth Layout */
+.sb-auth-shell {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+}
+.sb-auth-visual {
+    background: linear-gradient(145deg, #111827 0%, #312E81 55%, #4F46E5 100%);
+    color: #FFFFFF;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.sb-auth-visual h2 { color: #FFFFFF; }
+.sb-auth-visual .sb-brand { color: #FFFFFF; }
+.sb-auth-visual .sb-brand span { color: #C4B5FD; }
+.sb-auth-visual .sb-eyebrow { color: #C4B5FD; }
+.sb-auth-visual .sb-muted { color: #E2E8F0 !important; }
+.sb-auth-panel {
+    background: var(--sb-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1.5rem;
+}
+.sb-auth-card {
+    width: 100%;
+    max-width: 450px;
+    background: var(--sb-surface);
+    border: 1px solid var(--sb-border);
+    border-radius: var(--sb-radius-lg);
+    padding: 2.25rem;
+    box-shadow: var(--sb-shadow);
+}
+.sb-pw-toggle {
+    position: relative;
+}
+.sb-pw-btn {
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: 0;
+    color: var(--sb-muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+}

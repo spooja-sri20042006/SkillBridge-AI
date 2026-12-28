@@ -1,0 +1,30 @@
+/* SkillBridge AI — Base & Typography */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body.sb-body {
+    margin: 0;
+    background: var(--sb-bg);
+    color: var(--sb-text);
+    font-family: var(--sb-font);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+}
+h1, h2, h3, h4, h5, h6 {
+    color: var(--sb-navy);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+a { color: var(--sb-primary); }
+:focus-visible { outline: 2px solid var(--sb-primary); outline-offset: 2px; }
+.sb-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sb-primary);
+}
+.sb-muted { color: var(--sb-muted) !important; }
+.sb-primary-text { color: var(--sb-primary) !important; }
+.sb-divider { border: 0; border-top: 1px solid var(--sb-border); margin: 1.75rem 0; }

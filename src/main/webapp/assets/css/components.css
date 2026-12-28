@@ -1,0 +1,137 @@
+/* SkillBridge AI — Reusable Components */
+.sb-card {
+    background: var(--sb-surface);
+    border: 1px solid var(--sb-border);
+    border-radius: var(--sb-radius);
+    box-shadow: var(--sb-shadow-sm);
+    color: var(--sb-text);
+    transition: box-shadow var(--sb-transition), transform var(--sb-transition), border-color var(--sb-transition);
+}
+.sb-card-interactive:hover {
+    border-color: var(--sb-border-strong);
+    box-shadow: var(--sb-shadow);
+    transform: translateY(-2px);
+}
+.sb-card-muted {
+    background: var(--sb-bg);
+    border: 1px solid var(--sb-border);
+    border-radius: var(--sb-radius-sm);
+}
+.btn-sb-primary, .btn-sb-gold {
+    background: var(--sb-primary);
+    color: #FFFFFF;
+    border: 1px solid var(--sb-primary);
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.62rem 1.25rem;
+    border-radius: var(--sb-radius-sm);
+    transition: background var(--sb-transition), transform var(--sb-transition), box-shadow var(--sb-transition);
+}
+.btn-sb-primary:hover, .btn-sb-gold:hover {
+    background: var(--sb-primary-hover);
+    border-color: var(--sb-primary-hover);
+    color: #FFFFFF;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, 0.22);
+}
+.btn-sb-outline {
+    background: var(--sb-surface);
+    color: var(--sb-navy);
+    border: 1px solid var(--sb-border-strong);
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.62rem 1.25rem;
+    border-radius: var(--sb-radius-sm);
+}
+.btn-sb-outline:hover { background: var(--sb-bg); color: var(--sb-primary); border-color: var(--sb-primary); }
+.btn-sb-warning, .btn-sb-amber {
+    background: var(--sb-warning-soft);
+    color: #92400E;
+    border: 1px solid #FCD34D;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.45rem 0.9rem;
+    border-radius: var(--sb-radius-sm);
+}
+.btn-sb-warning:hover, .btn-sb-amber:hover { background: #FEF3C7; color: #78350F; }
+.btn-sb-sm { padding: 0.38rem 0.8rem; font-size: 0.78rem; }
+.sb-badge {
+    display: inline-block;
+    padding: 0.22rem 0.6rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border-radius: 999px;
+    background: var(--sb-primary-soft);
+    color: var(--sb-primary);
+}
+.sb-badge-success { background: var(--sb-success-soft); color: #065F46; }
+.sb-badge-amber { background: var(--sb-warning-soft); color: #92400E; }
+.sb-badge-danger { background: var(--sb-error-soft); color: #991B1B; }
+.sb-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--sb-navy);
+    margin-bottom: 0.35rem;
+}
+.form-control, .form-select {
+    background: var(--sb-surface);
+    border: 1px solid var(--sb-border-strong);
+    border-radius: var(--sb-radius-sm);
+    color: var(--sb-text);
+    padding: 0.6rem 0.85rem;
+    font-size: 0.9rem;
+}
+.form-control:focus, .form-select:focus {
+    border-color: var(--sb-primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+}
+.sb-table { color: var(--sb-text); margin-bottom: 0; }
+.sb-table thead th {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--sb-muted);
+    background: var(--sb-bg);
+    border-bottom: 1px solid var(--sb-border);
+    padding: 0.75rem 1rem;
+}
+.sb-table tbody td { padding: 0.8rem 1rem; border-color: var(--sb-border); vertical-align: middle; }
+.sb-progress { height: 8px; background: #E2E8F0; border-radius: 999px; overflow: hidden; }
+.sb-progress-bar { height: 100%; background: linear-gradient(90deg, var(--sb-primary), var(--sb-secondary)); border-radius: 999px; transition: width 350ms ease; }
+.sb-alert {
+    padding: 0.75rem 1rem;
+    border-radius: var(--sb-radius-sm);
+    font-size: 0.88rem;
+    border: 1px solid #A7F3D0;
+    background: var(--sb-success-soft);
+    color: #065F46;
+}
+.sb-alert-error { border-color: #FECACA; background: var(--sb-error-soft); color: #991B1B; }
+.sb-empty {
+    padding: 1.75rem 1rem;
+    text-align: center;
+    border: 1px dashed var(--sb-border-strong);
+    border-radius: var(--sb-radius-sm);
+    color: var(--sb-muted);
+    font-size: 0.88rem;
+    background: var(--sb-bg);
+}
+.sb-step-num {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 0.6rem;
+    background: var(--sb-primary-soft);
+    color: var(--sb-primary);
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.modal-content.sb-modal {
+    background: var(--sb-surface);
+    border: 1px solid var(--sb-border);
+    border-radius: var(--sb-radius-lg);
+    box-shadow: var(--sb-shadow-lg);
+}

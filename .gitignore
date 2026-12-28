@@ -1,0 +1,28 @@
+# Build output
+target/
+*.war
+
+# Local secrets & database overrides
+src/main/resources/db.local.properties
+*.local.properties
+*.env
+.env
+.env.*
+*.key
+*.pem
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS files
+Thumbs.db
+.DS_Store
