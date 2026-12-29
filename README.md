@@ -68,3 +68,9 @@ Browser (JSP + JSTL + Modular SaaS CSS + Vanilla JS)
 - [DEMO_GUIDE.md](docs/DEMO_GUIDE.md)
 - [INTERVIEW_NOTES.md](docs/INTERVIEW_NOTES.md)
 - [RESUME_POINTS.md](docs/RESUME_POINTS.md)
+
+## 🚀 Live Demo
+
+🔗 **https://skillbridge-ai-production-7a7996d0.up.railway.app/login**
+
+> A live full-stack application hosted on Railway.
